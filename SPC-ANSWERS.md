@@ -1,66 +1,65 @@
-# South Park Commons Application — Filled
-
-The general application, not the Founder Fellowship. SPC supports founders from the "-1" exploration stage onward through community, programming, and funding of $1M–$10M. Rolling: they reply within a few weeks on whether to move to interview, and aim to decide within a month.
-
-Three free-text boxes total — two required, both capped under 1000 characters, and one uncapped. The form is short, so the two capped answers carry the application.
-
-Every free-text question below has three versions:
-
-- **TINY** — one or two sentences. Use when the form is stricter than expected, or as the opening line of a reply to a recruiter.
-- **FORM** — the version that fits the 1000-character box. This is what gets pasted.
-- **LONG** — ~250 words. Exceeds the 1000-character cap, so it does **not** go in the two required boxes. Use it in "Anything else to add?", in the interview, or in a follow-up email.
-
-The cap is characters, not words. 1000 characters is ~150–170 words, so the 250-word version is roughly 1.6× too long for the required fields by design.
-
-Measured, with a 38-character URL substituted for each `<LINK>`:
-
-| Question | TINY | FORM | LONG |
-|---|---|---|---|
-| Q1 proudest project | 228 ch / 34 w | **940 ch / 157 w** | 1593 ch / 268 w |
-| Q2 artifacts | 212 ch / 32 w | **963 ch / 138 w** | 1598 ch / 246 w |
-| Q3 anything else | 282 ch / 51 w | — | 5803 ch / 950 w |
-
-Bold is what gets pasted into a capped box. Longer links eat the margin — Q2 has 37 characters of headroom, so keep the three URLs short or drop the shortener on them.
-
-`<PASTE>` and `<LINK>` mark the fields only you can fill.
+# South Park Commons Application
 
 ---
 
 ## Getting started
 
-**Q. Which best describes where you are in your journey today?** `*` (dropdown)
+**Which best describes where you are in your journey today?** `*`
 
-**A.** The option nearest to *building, pre-launch, not yet incorporated* — a working prototype and no first customer. Not the -1 pre-idea option: the direction is closed and 23,024 lines exist. If the list has no such option, take the latest pre-launch one.
+*To connect you with the right programs and resources, help us understand where you are today. Note that many founders start with us in the -1 exploration phase and then move directly into founding and funding their companies with us.*
+
+> Building, pre-launch — working prototype, no first customer, not yet incorporated.
+> (Not the -1 exploration option. If the list has no pre-launch option, take the latest one before launch.)
 
 ---
 
 ## About You
 
-| Field | Answer |
-|---|---|
-| Full Name | `<PASTE>` |
-| Email | itsmxzou@gmail.com |
-| Phone number | `<PASTE>` |
-| LinkedIn profile | `<PASTE>` |
-| Where will you be based? | San Francisco |
+**Full Name** `*`
 
-**Q. How did you hear about the application?** `*` (checkbox) — options are: From an SPC Community Member · From an SPC Staff Member · Friend (not a current or past SPC member) · X / Social Media · SPC Blog · SPC Event · Other. `<PASTE — tick the true one>`
+> `<PASTE>`
 
-**Q. Please briefly elaborate on the above**
+**Email** `*`
 
-**A.** `<PASTE the true referral — name the person, the post, or the event. If it was the SPC blog, name the piece.>`
+> itsmxzou@gmail.com
+
+**Phone number** `*`
+
+> `<PASTE>`
+
+**LinkedIn profile** `*`
+
+> `<PASTE>`
+
+**Where will you be based?** `*`
+
+> San Francisco
+
+**How did you hear about the application?** `*`
+
+- [ ] From an SPC Community Member
+- [ ] From an SPC Staff Member
+- [ ] Friend (not a current or past SPC member)
+- [ ] X / Social Media
+- [ ] SPC Blog
+- [ ] SPC Event
+- [ ] Other
+
+> `<TICK the true one>`
+
+**Please briefly elaborate on the above**
+
+*We'd love to know who referred you, or which account, post, event, or resource led you here.*
+
+> `<PASTE — name the person, the account, the post, or the event. If it was the SPC blog, name the piece.>`
 
 ---
 
-## Q1 — Proudest product, project, or achievement `*`
+## Background and Prior Work
 
-*Form limit: under 1000 characters. Must include a link.*
+**What personal or professional product, project, or achievement are you most proud of? Please link us to it and briefly tell us about it.** `*`
 
-### TINY
-
-> Valoric: an AI builder where a failed generation cannot be billed, because a proposal that fails the type-check does not exist. 23,024 lines, 64 of 72 gates passing, attempt seven at one idea. `<LINK>`
-
-### FORM
+*Possible examples: gold medal competitive programmer, Division 1 college athlete, led the GPT-3 dev team, built a $500k revenue window washing business in college, etc. Feel free to brag. Keep under 1000 characters.*
 
 > Valoric — a substrate where invalid software cannot be represented. `<LINK>`
 >
@@ -72,29 +71,9 @@ Bold is what gets pasted into a capped box. Longer links eat the margin — Q2 h
 >
 > It is attempt seven. Six prior repositories in six languages kept the same architecture — which is how I know the IR is load-bearing and not a preference.
 
-### LONG
+**Share 2-3 artifacts that illustrate your ability to do high-quality work.** `*`
 
-> Valoric — a substrate where invalid software cannot be represented. `<LINK>`
->
-> Every AI builder charges you for its own failures. Roughly half of Bolt's tokens burn on errors; Figma Make bills 75 credits for a failed prompt. That is not a defect they will patch. Probabilistic generation is their cost of goods, so failures are load-bearing revenue, and the pricing page is a direct readout of the architecture.
->
-> I made failure unrepresentable instead of cheaper. An app is not a pile of files; it is one typed artifact, and the canvas, the source code and the running program are three projections of it. The model proposes intermediate representation behind two gates — a schema parse, then a graph type-check. A proposal that fails either gate does not exist, and what does not exist cannot be billed. Every mutation down to the keystroke is a typed event in an append-only ledger the user owns, so undo, replay, branching, diff and time-travel are reads of that ledger rather than features layered on top of it.
->
-> Built so far: 23,024 lines of Haxe compiled to JavaScript, C++ and an evaluator, byte-identical across all three and proven by gate. 64 of 72 gates pass. The spine is verified end to end — prompt, IR, strict parse, bounded repair, running app, edit with live state surviving, branching version DAG, native compile.
->
-> It is attempt seven at one project. Nine prior repositories were built and studied, and the architecture never changed across six of them in six languages — which is how I know the IR is the load-bearing decision and not a preference.
-
----
-
-## Q2 — 2-3 artifacts that illustrate your ability to do high-quality work `*`
-
-*Form limit: under 1000 characters.*
-
-### TINY
-
-> Three: the repo, where 72 gates each print what they did *not* prove; a falsifier list written before the code; and a post-mortem of the nine repositories that preceded this one. `<LINK>`
-
-### FORM
+*Link and explain any side projects, curiosities, or experiments you've developed that might help us understand how you think or what you're drawn to. Keep under 1000 characters.*
 
 > **1. The repo.** `<LINK>` — `./verify.sh` runs 72 gates and each prints what it did *not* prove. The status line reads 64/72, not "nearly done." The `ir_parity` gate proves cpp == js == eval byte-identical. 49 commits since 26 July 2026, a verified 1,200–1,300 correct lines per day.
 >
@@ -102,27 +81,15 @@ Bold is what gets pasted into a capped box. Longer links eat the margin — Q2 h
 >
 > **3. The nine-repository post-mortem.** `<LINK>` — nine repos built and studied before this one, six laws extracted: small deterministic kernels finish where maximal scope dies; propose-and-dispose was independently reinvented five times; generate-from-IR beats recover-from-output; work arrives in 1–3 day bursts, so milestones must be burst-sized; gates or death.
 
-### LONG
-
-> **1. The repository.** `<LINK>` — `./verify.sh` runs 72 gates, and every gate prints what it did *not* prove. The status line reads 64 of 72, never "nearly done." The `ir_parity` gate is the one I would show first: it proves the C++ target, the JavaScript target and the evaluator emit byte-identical output from the same IR, which is the claim the whole substrate rests on. 49 commits since 26 July 2026 at a verified 1,200–1,300 correct lines per day, which is why the remaining budget is arithmetic rather than optimism.
->
-> **2. The falsifier list.** `<LINK>` — five conditions written down before the code, ordered hardest first, each stating the observation that would kill the project. The first one ends it: if a closed algebra needs escape hatches to express ordinary applications, the core claim is dead and no amount of engineering saves it. I publish what would prove me wrong, because a claim defended is worth less than a claim exposed.
->
-> **3. The nine-repository post-mortem.** `<LINK>` — nine repositories built and studied before this one, six empirical laws extracted. Small deterministic kernels finish where maximal scope dies. Propose-and-dispose was independently reinvented five times across those repos. Generate-from-IR wins where recover-from-output loses. Work arrives in one-to-three day bursts, so milestones must be burst-sized. Gates or death.
->
-> I do not have a résumé line that explains me. I have a measured rate, a record of being wrong on purpose, and six rewrites that converged on the same architecture.
-
 ---
 
-## Q3 — Anything else to add?
+## Staying in touch
 
-*No stated limit. This is where the interview is won.*
+**Regardless of the outcome of your application, would you like to stay in touch with SPC to hear about future events, updates, or interesting roles at SPC companies?**
 
-### TINY
+- [x] Yes
 
-> The incumbents cannot stop billing for failures, because failure is their cost of goods. I can, because a failed proposal never exists. $40 flat, no credits, open-core, ledger replicated. I am one founder with the -1 solved and the 0 side thin — that is what I want the Commons for.
-
-### LONG
+**Anything else to add?**
 
 > **Why now, and why this was impossible two years ago.**
 >
@@ -163,19 +130,3 @@ Bold is what gets pasted into a capped box. Longer links eat the margin — Q2 h
 > **Why SPC.**
 >
 > I am one technical founder. That is the largest risk in this application and I am not going to dress it as focus. I have the -1 side solved — the direction is closed, the architecture has survived six rewrites, and the remaining budget is arithmetic against a measured rate. The 0 side is where I am thin. I need people who have taken a substrate to a first cohort, and a room dense enough that my falsifiers get attacked by someone other than me. Every claim above ships with the observation that would kill it, and I would rather have five of those killed in eight weeks than defend them alone for a year.
-
----
-
-## Staying in touch
-
-**Q. Regardless of the outcome, would you like to stay in touch with SPC?** — leave checked.
-
----
-
-## Pre-submit checklist
-
-- [ ] Three `<LINK>` placeholders resolved — repo, falsifiers, post-mortem. Every link public and loading.
-- [ ] Name, phone, LinkedIn filled.
-- [ ] Referral answer is the true one.
-- [ ] Both required answers pasted as the **FORM** version, confirmed under 1000 characters in the form itself.
-- [ ] Q3 pasted into "Anything else to add?" — uncapped, so the LONG version goes there.
