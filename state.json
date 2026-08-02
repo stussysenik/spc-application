@@ -1,0 +1,16 @@
+{
+  "phase": "SPC_APPLICATION",
+  "substrate": "INITIALIZED",
+  "velocity": "COMPOUNDING",
+  "vision": {
+    "software": "Valoric",
+    "infrastructure": "Golem",
+    "hardware": "Creator Series",
+    "interface": "NLP CLI"
+  },
+  "targets": [
+    "South Park Commons Application",
+    "Bell Labs R&D Output",
+    "18-Month Deployment"
+  ]
+}
